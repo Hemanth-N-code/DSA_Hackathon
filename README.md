@@ -1,0 +1,2 @@
+This repository contains the analysis and visualization dashboard developed to meet the objective of the Customer-Segment & Customer-Level Insights challenge. The goal was to deep-dive into customer purchasing behavior across different segments to inform targeted marketing and loyalty programs.
+Objective is to understand which customer segments (Consumer, Corporate, Home Office) generate the most value and to identify key high-value/high-risk customers for strategic targeting and retention efforts.
